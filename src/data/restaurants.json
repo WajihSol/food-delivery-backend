@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Pizza Palace",
+    "cuisine": "Italian",
+    "address": "123 Main Street, New York, NY",
+    "phone": "+1-555-0123",
+    "email": "info@pizzapalace.com",
+    "status": "active",
+    "rating": 4.5,
+    "deliveryTime": "25-35 min",
+    "image": "/images/restaurant1.jpg",
+    "description": "Authentic Italian pizzas made with fresh ingredients",
+    "createdAt": "2024-01-01T10:00:00Z",
+    "ownerId": 2
+  },
+  {
+    "id": 2,
+    "name": "Burger Kingdom",
+    "cuisine": "American",
+    "address": "456 Oak Avenue, New York, NY",
+    "phone": "+1-555-0124",
+    "email": "contact@burgerkingdom.com",
+    "status": "active",
+    "rating": 4.2,
+    "deliveryTime": "20-30 min",
+    "image": "/images/restaurant2.jpg",
+    "description": "Gourmet burgers and crispy fries",
+    "createdAt": "2024-01-02T11:00:00Z",
+    "ownerId": 2
+  },
+  {
+    "id": 4,
+    "name": "Pasta Heaven",
+    "cuisine": "Italian",
+    "address": "321 Pasta Lane, New York, NY",
+    "phone": "+1-555-0133",
+    "email": "contact@pastagourmet.com",
+    "description": "Delicious homemade pasta and sauces",
+    "status": "approved",
+    "createdAt": "2025-11-05T20:13:57.614Z",
+    "ownerId": 2
+  }
+]

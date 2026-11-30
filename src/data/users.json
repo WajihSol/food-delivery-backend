@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "username": "admin",
+    "password": "admin123",
+    "name": "Administrator",
+    "role": "admin",
+    "email": "admin@fooddelivery.com",
+    "phone": "00000000",
+    "certificateFile": null,
+    "status": "active",
+    "createdAt": "2021-01-01T00:00:00Z"
+  },
+  {
+    "id": 2,
+    "username": "owner1",
+    "password": "owner123",
+    "name": "Wajih",
+    "role": "owner",
+    "email": "owner1@fooddelivery.com",
+    "phone": "55667788",
+    "certificateFile": "uploads/owner1-cert.pdf",
+    "status": "pending",
+    "createdAt": "2023-01-01T00:00:00Z"
+  },
+  {
+    "id": 3,
+    "username": "customer1",
+    "password": "customer123",
+    "name": "John Doe",
+    "role": "customer",
+    "email": "john@example.com",
+    "phone": "22233444",
+    "certificateFile": null,
+    "status": "active",
+    "createdAt": "2024-01-10T00:00:00Z"
+  },
+  {
+    "id": 4,
+    "username": "sam",
+    "password": "sam123",
+    "name": "Sam Joe",
+    "role": "customer",
+    "email": "sam@example.com",
+    "phone": "22334455",
+    "certificateFile": null,
+    "status": "active",
+    "createdAt": "2021-01-01T00:00:00Z"
+  },
+  {
+    "id": 5,
+    "username": "driver1",
+    "password": "driver123",
+    "name": "Sam Driver",
+    "role": "driver",
+    "email": "driver1@example.com",
+    "phone": "99887766",
+    "certificateFile": "uploads/driver1-license.jpg",
+    "status": "pending",
+    "createdAt": "2021-01-01T00:00:00Z"
+  }
+]

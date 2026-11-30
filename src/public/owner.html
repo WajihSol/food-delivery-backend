@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Owner Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>My Restaurants</h1>
+    <div id="ownerRestaurants"></div>
+
+    <h2>Add New Restaurant</h2>
+    <form id="addRestaurantForm">
+      <input type="text" id="restName" placeholder="Restaurant Name" required>
+      <input type="text" id="restCuisine" placeholder="Cuisine" required>
+      <input type="text" id="restAddress" placeholder="Address">
+      <input type="text" id="restPhone" placeholder="Phone">
+      <input type="email" id="restEmail" placeholder="Email">
+      <textarea id="restDesc" placeholder="Description"></textarea>
+      <button type="submit">Add Restaurant</button>
+    </form>
+
+    <h2>Orders</h2>
+    <div id="restaurantOrders"></div>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>

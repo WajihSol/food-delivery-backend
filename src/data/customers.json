@@ -1,0 +1,15 @@
+[
+    {
+      "id": 3,
+      "name": "John Doe",
+      "email": "john@example.com",
+      "phone": "+1-555-0101",
+      "address": "123 Main St, Apt 4B, New York, NY",
+      "joinDate": "2024-01-10",
+      "totalOrders": 15,
+      "totalSpent": 245.50,
+      "lastOrder": "2024-01-15T14:30:00Z",
+      "favoriteRestaurants": [1, 2],
+      "createdAt": "2024-01-10T08:00:00Z"
+    }
+  ]

@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1,
+    "name": "Margherita Pizza",
+    "description": "Classic pizza with tomato sauce, fresh mozzarella, and basil",
+    "price": 12.99,
+    "category": "Pizza",
+    "restaurantId": 1,
+    "available": true,
+    "image": "/images/margherita.jpg",
+    "ingredients": ["Tomato sauce", "Mozzarella", "Fresh basil"],
+    "preparationTime": 15,
+    "createdAt": "2024-01-10T09:00:00Z"
+  },
+  {
+    "id": 2,
+    "name": "Pepperoni Pizza",
+    "description": "Pizza with tomato sauce, mozzarella, and pepperoni",
+    "price": 14.99,
+    "category": "Pizza",
+    "restaurantId": 1,
+    "available": true,
+    "image": "/images/pepperoni.jpg",
+    "ingredients": ["Tomato sauce", "Mozzarella", "Pepperoni"],
+    "preparationTime": 15,
+    "createdAt": "2024-01-10T09:30:00Z"
+  }
+]

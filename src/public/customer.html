@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Customer Dashboard</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="https://js.stripe.com/v3/"></script>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Restaurants</h1>
+      <form id="searchForm">
+        <input type="text" id="cuisine" placeholder="Search by cuisine" />
+        <button type="submit">Search</button>
+      </form>
+
+      <div id="restaurants"></div>
+
+      <div id="menu" style="display: none">
+        <h2 id="restaurantName"></h2>
+        <div id="menuItems"></div>
+        <button id="backBtn">Back to Restaurants</button>
+      </div>
+
+      <div id="cart">
+        <h2>Your Cart</h2>
+        <div id="cartItems"></div>
+        <input type="text" id="address" placeholder="Delivery address" />
+        <select id="paymentMethod">
+          <option value="credit_card">Credit Card</option>
+          <option value="cash">Cash</option>
+        </select>
+        <button id="placeOrderBtn">Place Order</button>
+      </div>
+
+      <h2>Your Orders</h2>
+      <div id="customerOrders"></div>
+    </div>
+
+    <script src="js/cart.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

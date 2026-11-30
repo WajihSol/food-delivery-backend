@@ -1,0 +1,25 @@
+[
+    {
+      "id": 1,
+      "name": "Mike Driver",
+      "email": "mike@example.com",
+      "phone": "+1-555-0201",
+      "vehicle": {
+        "type": "car",
+        "model": "Honda Civic",
+        "color": "Blue",
+        "licensePlate": "ABC123"
+      },
+      "status": "available",
+      "rating": 4.8,
+      "totalDeliveries": 145,
+      "currentLocation": {
+        "lat": 40.7128,
+        "lng": -74.0060,
+        "address": "123 Main Street, New York, NY"
+      },
+      "earnings": 2540.50,
+      "online": true,
+      "createdAt": "2024-01-01T08:00:00Z"
+    }
+  ]
